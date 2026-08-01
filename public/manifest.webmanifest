@@ -1,0 +1,10 @@
+{
+  "name": "館しごと",
+  "short_name": "館しごと",
+  "description": "学芸員・文化財・ミュージアム求人を締切と専門から探す公開求人札。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2eee4",
+  "theme_color": "#f2eee4",
+  "icons": [{ "src": "/favicon.png", "sizes": "64x64", "type": "image/png" }]
+}
